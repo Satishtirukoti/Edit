@@ -1,0 +1,138 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Editkaro.in - Video Editing Agency</title>
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+
+  <!-- NAVBAR -->
+  <nav class="navbar">
+    <div class="container">
+      <div class="logo">🎬 EDITKARO</div>
+      <ul class="nav-menu">
+        <li><a href="#hero">Home</a></li>
+        <li><a href="#portfolio">Portfolio</a></li>
+        <li><a href="#stats">Stats</a></li>
+        <li><a href="#contact">Contact</a></li>
+      </ul>
+    </div>
+  </nav>
+
+  <!-- HERO SECTION -->
+  <section id="hero" class="hero">
+    <div class="hero-content">
+      <span class="hero-badge">Award-Winning Agency</span>
+      <h1>Transform Your Vision Into <span class="gradient-text">Viral Content</span></h1>
+      <p>Premium video editing for brands that want to stand out.</p>
+      <p class="hero-stats">500+ Projects • 50M+ Views • 200+ Happy Clients</p>
+
+      <div class="hero-buttons">
+        <a href="#portfolio" class="btn btn-primary">View Portfolio</a>
+        <a href="#contact" class="btn btn-secondary">Start Project</a>
+      </div>
+    </div>
+  </section>
+
+  <!-- PORTFOLIO SECTION -->
+  <section id="portfolio" class="portfolio">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">✦ Our Work</span>
+        <h2>Featured Projects</h2>
+        <p>Explore our diverse portfolio across multiple categories</p>
+      </div>
+
+      <div class="filters">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="short">Short-Form</button>
+        <button class="filter-btn" data-filter="long">Long-Form</button>
+        <button class="filter-btn" data-filter="gaming">Gaming</button>
+        <button class="filter-btn" data-filter="sports">Sports</button>
+        <button class="filter-btn" data-filter="ecom">eCommerce</button>
+        <button class="filter-btn" data-filter="color">Color Grading</button>
+        <button class="filter-btn" data-filter="anime">Anime</button>
+      </div>
+
+      <div class="portfolio-grid" id="portfolioGrid"></div>
+    </div>
+  </section>
+
+  <!-- STATS SECTION -->
+  <section id="stats" class="stats">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">✦ Our Impact</span>
+        <h2>Numbers That Matter</h2>
+      </div>
+
+      <div class="stats-grid">
+        <div class="stat-card">
+          <div class="stat-number">500+</div>
+          <div class="stat-label">Projects Completed</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-number">50M+</div>
+          <div class="stat-label">Views Generated</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-number">200+</div>
+          <div class="stat-label">Happy Clients</div>
+        </div>
+
+        <div class="stat-card">
+          <div class="stat-number">10+</div>
+          <div class="stat-label">Years Experience</div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- CONTACT SECTION -->
+  <section id="contact" class="contact">
+    <div class="container">
+      <div class="section-header">
+        <span class="section-label">✦ Get In Touch</span>
+        <h2>Start Your Next Project</h2>
+        <p>Let’s create something amazing together.</p>
+      </div>
+
+      <form class="contact-form" id="contactForm">
+        <div class="form-row">
+          <input type="text" name="name" placeholder="Your Name" required />
+          <input type="email" name="email" placeholder="Your Email" required />
+        </div>
+
+        <select name="projectType" required>
+          <option value="">Select Project Type</option>
+          <option value="short">Short-Form Content</option>
+          <option value="long">Long-Form</option>
+          <option value="gaming">Gaming</option>
+          <option value="sports">Sports</option>
+          <option value="ecom">eCommerce Ads</option>
+          <option value="color">Color Grading</option>
+          <option value="anime">Anime</option>
+        </select>
+
+        <textarea name="message" rows="5" placeholder="Tell us about your project..." required></textarea>
+
+        <button type="submit" class="btn btn-primary btn-full">Send Message</button>
+      </form>
+    </div>
+  </section>
+
+  <!-- FOOTER -->
+  <footer class="footer">
+    <div class="container">
+      <p>&copy; 2024 Editkaro.in | Premium Video Editing Agency</p>
+      <p>Transforming visions into viral content</p>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
